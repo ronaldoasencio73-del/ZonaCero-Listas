@@ -3,6 +3,10 @@
     "1010": {
       "type": "m3u",
       "url": "http://superxlatino.com:8880/get.php?username=nicolas@&password=KNGdbXTjJmhF&type=m3u_plus&output=ts"
+    },
+    "1011": {
+      "type": "m3u",
+      "url": "http://daleplaytv.vip:80/get.php?username=DiegoCopaIPTVCLUB&password=p64fMeYvQcsk&type=m3u_plus"
     }
   }
 }
