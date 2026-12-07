@@ -1,6 +1,6 @@
 {
   "version": "1.8",
   "versionName": "1.8",
-  "changelog": "• Licencia por código de cliente (modo privado)\n• TV+ optimizado con Paging 3 (listas grandes sin lag)\n• Más estabilidad VLC y corrección de pantalla negra\n• Episodios anterior/siguiente + controles mejorados",
-  "apkUrl": "https://github.com/ronaldoasencio73-del/ZonaCero-Listas/releases/download/1.7/BixSpor.Pro_1.7.apk"
+  "changelog": "• Reproductores Exo/VLC sin congelamientos ni pantalla negra\n• Reanuda al instante al volver de segundo plano y guarda tu posición\n• Recuperación automática si el stream se cae\n• Catálogo público gratuito + modo privado por código personal\n• TV+ fluido con Paging 3 (listas grandes sin lag)\n• Episodios anterior/siguiente + controles mejorados\n• Búsqueda más rápida y filtro de contenido adulto\n• App más segura y ligera + nuevo aviso de actualización con progreso",
+  "apkUrl": "https://github.com/ronaldoasencio73-del/ZonaCero-Listas/releases/download/1.8/BixSpor.Pro_1.8.apk"
 }
