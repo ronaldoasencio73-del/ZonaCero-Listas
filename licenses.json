@@ -7,6 +7,10 @@
     "2026": {
       "type": "m3u",
       "url": "http://superxlatino.com:8880/get.php?username=REDWORLD8282&password=XAJajSkPBRWH&type=m3u_plus&output=ts"
+    },
+    "3030": {
+      "type": "m3u",
+      "url": "http://superxlatino.com:8880/get.php?username=REDWORLD8282&password=XAJajSkPBRWH&type=m3u_plus"
     }
   }
 }
