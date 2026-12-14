@@ -1,18 +1,18 @@
 {
   "codes": {
-    "123": {
+    "Vip1": {
       "type": "m3u",
       "url": "http://zonacero.lat:8080/get.php?username=triump123&password=MAB1Q15AQ&type=m3u_plus"
     },
-    "2026": {
+    "Vip2": {
       "type": "m3u",
       "url": "http://daleplaytv.vip:80/get.php?username=9C00D37FA628&password=D37FA6289C00&type=m3u_plus"
     },
-    "40": {
+    "Vip3": {
       "type": "m3u",
       "url": "http://superxlatino.com:8880/get.php?username=MarkAriel@26&password=3LuVMwptEhvR&type=m3u_plus"
     },
-    "777": {
+    "Vip4": {
       "type": "m3u",
       "url": "http://zonacero.lat:8080/get.php?username=IPTVPLAYZ1371&password=AeaFbTAA4LMg&type=m3u_plus"
     }
